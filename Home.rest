@@ -45,3 +45,7 @@ Here is the script to use in the code editor for general use:
     game.Players.LocalPlayer.PlayerGui.ChaosMod:Destroy()
   end)
   loadstring(game:HttpGet("https://raw.githubusercontent.com/ZenCreates/Doors-Chaos-mod/main/main.lua"))()
+
+Once the script runs, it should stop the shop music, load the menu, and play its own music. 
+
+Pressing play will fade the menu out to the game where you can leave the elevator. Doing so will initiate the chaos.
