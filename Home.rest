@@ -1,0 +1,43 @@
+DOORS Chaos Mod
+%%%%%%%%%%%%%%%
+
+A mod for Doors that makes the game much harder
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.. contents::
+
+----
+
+Requirements
+============
+KRNL
+----
+
+This is currently the best free executor with a Byfron Bypass. You can download krnl `here <http://krnl.ca>`_
+
+Note: KRNL relies on a VPN to download all of its info it needs. The **ONLY** VPN that works is `ProtonVPN <https://protonvpn.com/download-windows>`_.
+
+
+Some Technical Competence / Patience
+------------------------------------
+
+This is not a process for people not willing to learn and tinker with things. This guide wont hold your hand through everything. Errors and unexpected issues are bound to happen and thats not something I can control.
+If you are experiencing issues; Don't give up or ask for help immediately. Instead, try to work out what went wrong and what you can do to fix it.
+
+This process will also take time. If you don't have patience, then this isn't the hobby for you.
+
+----
+
+Now that all of that is out of the way, lets get into the real tutorial.
+
+Execution
+=========
+
+Here is the script to use in the code editor for general use:
+
+::
+
+  pcall(function()
+    game.Players.LocalPlayer.PlayerGui.ChaosMod:Destroy()
+  end)
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/ZenCreates/Doors-Chaos-mod/main/main.lua"))()
