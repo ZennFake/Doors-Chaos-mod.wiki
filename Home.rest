@@ -35,6 +35,9 @@ Execution
 
 Here is the script to use in the code editor for general use:
 
+**NOTE: IT SHOULD ONLY BE USED ONCE THE PRE-RUN SHOP IS SHOWN.**
+**NOTE: IT SHOULD ONLY BE USED IN A SINGLEPLAYER GAME**
+
 ::
 
   pcall(function()
