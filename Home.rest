@@ -81,16 +81,9 @@ Annoyance Events
 - Slimed (slow character, 20s)
 - Settings popup (anchors character until closed)
 
+Extra Info
+==========
 
+This mod was meant to be a fun little challenge, both to use and to make. It's not meant to be malicious or anything, just something to give more life to doors gameplay while we wait for modifiers to be added.
 
-
-
-
-
-
-
-
-
-
-
-
+The script WILL NEVER be obfuscated. Making code open source is a big part of what makes modding/developing communities what they are. You are free to use whatever code you see in here, without the need for credit anywhere. The only exception is passing the ENTIRE script off as your own.
