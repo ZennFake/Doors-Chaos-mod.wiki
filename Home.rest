@@ -56,6 +56,10 @@ Lethal / Damage Events
 
 - Death on Crouch (10s)
 - Death on Hide (10s)
+- Crouch or Die (10s)
+- Halt (Hide or die, 7s)
+- Red Light Green Light (100s)
+- Explosion (-10hp)
 
 Entity / Scare Events
 ---------------------
@@ -63,15 +67,18 @@ Entity / Scare Events
 - Glitch Jumpscare
 - Timothy Jumpscare (50, .01s delay)
 - 10 Screeches
+- Fools Jumpscare (2s)
 
 Visual Events
 -------------
 
 - Blur screen (10s)
+- Seek Eyes (~5000, in current room)
 
 Annoyance Events
 ---------------
 
+- Slimed (slow character, 20s)
 - Settings popup (anchors character until closed)
 
 
@@ -81,10 +88,9 @@ Annoyance Events
 
 
 
-- Explosion
-- Seek Eyes (100, in current room)
 
-- Halt (Hide or die, 7s)
-- Slimed (slow character, 20s)
-- RLGL (100s)
-- Crouch or Die (10s)
+
+
+
+
+
