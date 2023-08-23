@@ -47,3 +47,44 @@ Here is the script to use in the code editor for general use:
 Once the script runs, it should stop the shop music, load the menu, and play its own music. 
 
 Pressing play will fade the menu out to the game where you can leave the elevator. Doing so will initiate the chaos.
+
+EVENTS
+======
+
+Lethal / Damage Events
+----------------------
+
+- Death on Crouch (10s)
+- Death on Hide (10s)
+
+Entity / Scare Events
+---------------------
+
+- Glitch Jumpscare
+- Timothy Jumpscare (50, .01s delay)
+- 10 Screeches
+
+Visual Events
+-------------
+
+- Blur screen (10s)
+
+Annoyance Events
+---------------
+
+- Settings popup (anchors character until closed)
+
+
+
+
+
+
+
+
+- Explosion
+- Seek Eyes (100, in current room)
+
+- Halt (Hide or die, 7s)
+- Slimed (slow character, 20s)
+- RLGL (100s)
+- Crouch or Die (10s)
