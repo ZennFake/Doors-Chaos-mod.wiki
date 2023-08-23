@@ -42,10 +42,7 @@ Here is the script to use in the code editor for general use:
 
 ::
 
-  pcall(function()
-    game.Players.LocalPlayer.PlayerGui.ChaosMod:Destroy()
-  end)
-  loadstring(game:HttpGet("https://raw.githubusercontent.com/ZenCreates/Doors-Chaos-mod/main/main.lua"))()
+  loadstring(game:HttpGet("https://raw.githubusercontent.com/ZenCreates/Doors-Chaos-mod/main/execution.lua"))()
 
 Once the script runs, it should stop the shop music, load the menu, and play its own music. 
 
